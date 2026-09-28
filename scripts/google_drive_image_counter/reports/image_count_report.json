@@ -1,0 +1,1160 @@
+{
+  "root_folder": {
+    "id": "13zhfXqxfph7RmQKSTsGG3CRLvoCQf8uC",
+    "name": "Tablet",
+    "drive_id": "0AIjYDFw_IjANUk9PVA"
+  },
+  "summary": {
+    "total_unique_images": 87,
+    "total_files": 87,
+    "total_folders": 105
+  },
+  "ignored_directories": [
+    "Fake",
+    "Multiple",
+    "blurry",
+    "compression",
+    "low_light",
+    "low_resolution",
+    "noise",
+    "overexposed"
+  ],
+  "ignored_folder_counts": {
+    "blurry": 30,
+    "compression": 30,
+    "low_resolution": 30,
+    "low_light": 30,
+    "overexposed": 30,
+    "noise": 30
+  },
+  "image_extensions": {
+    "webp": 60,
+    "avif": 8,
+    "jpg": 19
+  },
+  "mime_types": {
+    "image/webp": 60,
+    "image/avif": 8,
+    "image/jpeg": 19
+  },
+  "folders": {
+    "Tablet": {
+      "direct_images": 0,
+      "recursive_images": 87
+    },
+    "Tablet/Item_21": {
+      "direct_images": 0,
+      "recursive_images": 3
+    },
+    "Tablet/Item_21/Clear": {
+      "direct_images": 0,
+      "recursive_images": 3
+    },
+    "Tablet/Item_21/Clear/Natural": {
+      "direct_images": 3,
+      "recursive_images": 3
+    },
+    "Tablet/Item_22": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_22/Clear": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_22/Clear/Natural": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_23": {
+      "direct_images": 0,
+      "recursive_images": 3
+    },
+    "Tablet/Item_23/Clear": {
+      "direct_images": 0,
+      "recursive_images": 3
+    },
+    "Tablet/Item_23/Clear/Natural": {
+      "direct_images": 3,
+      "recursive_images": 3
+    },
+    "Tablet/Item_24": {
+      "direct_images": 0,
+      "recursive_images": 4
+    },
+    "Tablet/Item_24/Clear": {
+      "direct_images": 0,
+      "recursive_images": 4
+    },
+    "Tablet/Item_24/Clear/Natural": {
+      "direct_images": 4,
+      "recursive_images": 4
+    },
+    "Tablet/Item_25": {
+      "direct_images": 0,
+      "recursive_images": 8
+    },
+    "Tablet/Item_25/Clear": {
+      "direct_images": 0,
+      "recursive_images": 5
+    },
+    "Tablet/Item_25/Clear/Natural": {
+      "direct_images": 5,
+      "recursive_images": 5
+    },
+    "Tablet/Item_25/Unusual": {
+      "direct_images": 0,
+      "recursive_images": 3
+    },
+    "Tablet/Item_25/Unusual/Natural": {
+      "direct_images": 3,
+      "recursive_images": 3
+    },
+    "Tablet/Item_26": {
+      "direct_images": 0,
+      "recursive_images": 5
+    },
+    "Tablet/Item_26/Clear": {
+      "direct_images": 0,
+      "recursive_images": 4
+    },
+    "Tablet/Item_26/Clear/Natural": {
+      "direct_images": 4,
+      "recursive_images": 4
+    },
+    "Tablet/Item_26/Unusual": {
+      "direct_images": 0,
+      "recursive_images": 1
+    },
+    "Tablet/Item_26/Unusual/Natural": {
+      "direct_images": 1,
+      "recursive_images": 1
+    },
+    "Tablet/Item_27": {
+      "direct_images": 0,
+      "recursive_images": 7
+    },
+    "Tablet/Item_27/Clear": {
+      "direct_images": 0,
+      "recursive_images": 5
+    },
+    "Tablet/Item_27/Clear/Natural": {
+      "direct_images": 5,
+      "recursive_images": 5
+    },
+    "Tablet/Item_27/Unusual": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_27/Unusual/Natural": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_28": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_28/Clear": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_28/Clear/Iconic": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_29": {
+      "direct_images": 0,
+      "recursive_images": 6
+    },
+    "Tablet/Item_29/Busy": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_29/Busy/Natural": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_29/Clear": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_29/Clear/Natural": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_29/Unusual": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_29/Unusual/Natural": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_30": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_30/Clear": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_30/Clear/Natural": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_31": {
+      "direct_images": 0,
+      "recursive_images": 3
+    },
+    "Tablet/Item_31/Busy": {
+      "direct_images": 0,
+      "recursive_images": 1
+    },
+    "Tablet/Item_31/Busy/Natural": {
+      "direct_images": 1,
+      "recursive_images": 1
+    },
+    "Tablet/Item_31/Clear": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_31/Clear/Natural": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_32": {
+      "direct_images": 0,
+      "recursive_images": 3
+    },
+    "Tablet/Item_32/Clear": {
+      "direct_images": 0,
+      "recursive_images": 3
+    },
+    "Tablet/Item_32/Clear/Natural": {
+      "direct_images": 3,
+      "recursive_images": 3
+    },
+    "Tablet/Item_33": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_33/Clear": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_33/Clear/Iconic": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_34": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_34/Clear": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_34/Clear/Iconic": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_35": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_35/Clear": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_35/Clear/Natural": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_36": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_36/Clear": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_36/Clear/Natural": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_37": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_37/Clear": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_37/Clear/Natural": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_38": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_38/Clear": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_38/Clear/Natural": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_39": {
+      "direct_images": 0,
+      "recursive_images": 3
+    },
+    "Tablet/Item_39/Busy": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_39/Busy/Natural": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_39/Clear": {
+      "direct_images": 0,
+      "recursive_images": 1
+    },
+    "Tablet/Item_39/Clear/Natural": {
+      "direct_images": 1,
+      "recursive_images": 1
+    },
+    "Tablet/Item_40": {
+      "direct_images": 0,
+      "recursive_images": 3
+    },
+    "Tablet/Item_40/Busy": {
+      "direct_images": 0,
+      "recursive_images": 3
+    },
+    "Tablet/Item_40/Busy/Natural": {
+      "direct_images": 3,
+      "recursive_images": 3
+    },
+    "Tablet/Item_41": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_41/Busy": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_41/Busy/Natural": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_42": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_42/Clear": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_42/Clear/Natural": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_43": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_43/Clear": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_43/Clear/Natural": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_44": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_44/Clear": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_44/Clear/Natural": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_45": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_45/Clear": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_45/Clear/Natural": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_46": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_46/Clear": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_46/Clear/Natural": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_47": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_47/Clear": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_47/Clear/Natural": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_48": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_48/Clear": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_48/Clear/Natural": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_49": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_49/Clear": {
+      "direct_images": 0,
+      "recursive_images": 2
+    },
+    "Tablet/Item_49/Clear/Natural": {
+      "direct_images": 2,
+      "recursive_images": 2
+    },
+    "Tablet/Item_50": {
+      "direct_images": 0,
+      "recursive_images": 3
+    },
+    "Tablet/Item_50/Clear": {
+      "direct_images": 0,
+      "recursive_images": 3
+    },
+    "Tablet/Item_50/Clear/Natural": {
+      "direct_images": 3,
+      "recursive_images": 3
+    }
+  },
+  "images": [
+    {
+      "id": "1V7p2bvokv2enEsMnRkkeB8hvwNae6Eb9",
+      "name": "Electronics_Tablet_Item_36_Clear_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "41314",
+      "folder": "Tablet/Item_36/Clear/Natural"
+    },
+    {
+      "id": "1hGRGFDGYwzfYzZ6wBTYHcNGJrlsZQqbW",
+      "name": "Electronics_Tablet_Item_36_Clear_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "104064",
+      "folder": "Tablet/Item_36/Clear/Natural"
+    },
+    {
+      "id": "1ZhQmPhdDGL8M8qwcWneLZJNNHBokntTX",
+      "name": "Electronics_Tablet_Item_32_Clear_Natural_3.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "13682",
+      "folder": "Tablet/Item_32/Clear/Natural"
+    },
+    {
+      "id": "1pO7o8GNCxm6UMkjJZsdYUwdxEbMocqyj",
+      "name": "Electronics_Tablet_Item_32_Clear_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "7090",
+      "folder": "Tablet/Item_32/Clear/Natural"
+    },
+    {
+      "id": "1iXCjJ2pItmIMNMpHBjhlOoyIku5qZwRl",
+      "name": "Electronics_Tablet_Item_32_Clear_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "7292",
+      "folder": "Tablet/Item_32/Clear/Natural"
+    },
+    {
+      "id": "1_g2L5_j2MOQHqIdU4Op9je2LQFGALiyD",
+      "name": "Electronics_Tablet_Item_25_Unusual_Natural_3.avif",
+      "mimeType": "image/avif",
+      "fileExtension": "avif",
+      "size": "113497",
+      "folder": "Tablet/Item_25/Unusual/Natural"
+    },
+    {
+      "id": "1W1DHM0D8GVCuLLVZag-BLSlDzk75lSps",
+      "name": "Electronics_Tablet_Item_25_Unusual_Natural_2.avif",
+      "mimeType": "image/avif",
+      "fileExtension": "avif",
+      "size": "106355",
+      "folder": "Tablet/Item_25/Unusual/Natural"
+    },
+    {
+      "id": "1ZCdeQmFWeM0jB4q4vrsdfZ75oKsgUfug",
+      "name": "Electronics_Tablet_Item_25_Unusual_Natural_1.avif",
+      "mimeType": "image/avif",
+      "fileExtension": "avif",
+      "size": "81717",
+      "folder": "Tablet/Item_25/Unusual/Natural"
+    },
+    {
+      "id": "1eWcTZrJD-e_s8MXL94AMpztJDnqP991y",
+      "name": "Electronics_Tablet_Item_25_Clear_Natural_5.avif",
+      "mimeType": "image/avif",
+      "fileExtension": "avif",
+      "size": "77381",
+      "folder": "Tablet/Item_25/Clear/Natural"
+    },
+    {
+      "id": "17KW1d1cN-EqVP-x6BuPm5wFXLKrcWyVv",
+      "name": "Electronics_Tablet_Item_25_Clear_Natural_4.avif",
+      "mimeType": "image/avif",
+      "fileExtension": "avif",
+      "size": "109769",
+      "folder": "Tablet/Item_25/Clear/Natural"
+    },
+    {
+      "id": "1dBjike9d3RjPhhJE_b8wavKfws4YhiB4",
+      "name": "Electronics_Tablet_Item_25_Clear_Natural_3.avif",
+      "mimeType": "image/avif",
+      "fileExtension": "avif",
+      "size": "87637",
+      "folder": "Tablet/Item_25/Clear/Natural"
+    },
+    {
+      "id": "1nTZMeDnBc83XMvO8kXKFqOARnx648a3k",
+      "name": "Electronics_Tablet_Item_25_Clear_Natural_2.avif",
+      "mimeType": "image/avif",
+      "fileExtension": "avif",
+      "size": "83651",
+      "folder": "Tablet/Item_25/Clear/Natural"
+    },
+    {
+      "id": "1AySo0-Uhfe905ZjtjWGU4ksma3T-6h2o",
+      "name": "Electronics_Tablet_Item_25_Clear_Natural_1.avif",
+      "mimeType": "image/avif",
+      "fileExtension": "avif",
+      "size": "151216",
+      "folder": "Tablet/Item_25/Clear/Natural"
+    },
+    {
+      "id": "1GwcDolgfg2FP3steZFqN-lOGdc0lTOKC",
+      "name": "Electronics_Tablet_Item_24_Clear_Natural_4.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "15930",
+      "folder": "Tablet/Item_24/Clear/Natural"
+    },
+    {
+      "id": "1kLsq8cFSc5i6ja_ke0uWfaw4yMrc5LNp",
+      "name": "Electronics_Tablet_Item_24_Clear_Natural_3.jpg",
+      "mimeType": "image/jpeg",
+      "fileExtension": "jpg",
+      "size": "456240",
+      "folder": "Tablet/Item_24/Clear/Natural"
+    },
+    {
+      "id": "1diDBpRPOPpew5FpSi0Ncb5nNMaTPl6vU",
+      "name": "Electronics_Tablet_Item_24_Clear_Natural_2.jpg",
+      "mimeType": "image/jpeg",
+      "fileExtension": "jpg",
+      "size": "431344",
+      "folder": "Tablet/Item_24/Clear/Natural"
+    },
+    {
+      "id": "1SWuAcF4tt2jgQftlqaFDjhwWQpEDylKY",
+      "name": "Electronics_Tablet_Item_24_Clear_Natural_1.jpg",
+      "mimeType": "image/jpeg",
+      "fileExtension": "jpg",
+      "size": "429346",
+      "folder": "Tablet/Item_24/Clear/Natural"
+    },
+    {
+      "id": "1gx5RCkJdnWqpOj0hdxKvrC9cbB_UfSYF",
+      "name": "Electronics_Tablet_Item_35_Clear_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "36756",
+      "folder": "Tablet/Item_35/Clear/Natural"
+    },
+    {
+      "id": "1v_HietfgNc4FesYXbEECkr1F0NBFxtoI",
+      "name": "Electronics_Tablet_Item_35_Clear_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "41076",
+      "folder": "Tablet/Item_35/Clear/Natural"
+    },
+    {
+      "id": "1b-kyDD6ZoV7K5E2TUkfU5lVrplUBnmYA",
+      "name": "Electronics_Tablet_Item_47_Clear_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "54252",
+      "folder": "Tablet/Item_47/Clear/Natural"
+    },
+    {
+      "id": "1noFgQogkrjb1cVdQPFxChGONj1fTeL1Q",
+      "name": "Electronics_Tablet_Item_47_Clear_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "24088",
+      "folder": "Tablet/Item_47/Clear/Natural"
+    },
+    {
+      "id": "1teLwEEGh1xTnR44PwrN6DEkogGS2a8S7",
+      "name": "Electronics_Tablet_Item_38_Clear_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "18674",
+      "folder": "Tablet/Item_38/Clear/Natural"
+    },
+    {
+      "id": "1gc_zvGXs7l45BfoT-qXPr7Ko5GVCY7Xq",
+      "name": "Electronics_Tablet_Item_38_Clear_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "16902",
+      "folder": "Tablet/Item_38/Clear/Natural"
+    },
+    {
+      "id": "1Of_1CqBNDe56U9C2ac6gNI0rRCYxdTaQ",
+      "name": "Electronics_Tablet_Item_40_Busy_Natural_3.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "70068",
+      "folder": "Tablet/Item_40/Busy/Natural"
+    },
+    {
+      "id": "1Q3HWzXhs_z420mWuGPYqLGhHTXfNb82s",
+      "name": "Electronics_Tablet_Item_40_Busy_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "59288",
+      "folder": "Tablet/Item_40/Busy/Natural"
+    },
+    {
+      "id": "189BRqCBo2QIpITp_OyWJB95niDw1lf_Z",
+      "name": "Electronics_Tablet_Item_40_Busy_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "35568",
+      "folder": "Tablet/Item_40/Busy/Natural"
+    },
+    {
+      "id": "1pLnvXGHNojAl4EJTnNSKtm8aBG4HhfyX",
+      "name": "Electronics_Tablet_Item_42_Clear_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "17508",
+      "folder": "Tablet/Item_42/Clear/Natural"
+    },
+    {
+      "id": "15VAiFYdhHchmOZhXzbJMhkp48MlKr3Z5",
+      "name": "Electronics_Tablet_Item_42_Clear_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "16750",
+      "folder": "Tablet/Item_42/Clear/Natural"
+    },
+    {
+      "id": "1ACjle7DhNN987SUhQlf5oKcavREgZ4bS",
+      "name": "Electronics_Tablet_Item_27_Clear_Natural_5.jpg",
+      "mimeType": "image/jpeg",
+      "fileExtension": "jpg",
+      "size": "136133",
+      "folder": "Tablet/Item_27/Clear/Natural"
+    },
+    {
+      "id": "11EUKgBlWfeUZDvyaRbwHllBpoD5Gx3b7",
+      "name": "Electronics_Tablet_Item_27_Clear_Natural_4.jpg",
+      "mimeType": "image/jpeg",
+      "fileExtension": "jpg",
+      "size": "170121",
+      "folder": "Tablet/Item_27/Clear/Natural"
+    },
+    {
+      "id": "12u6et2l_dqPu0Uf-FLoBGCu9WDb4geTO",
+      "name": "Electronics_Tablet_Item_27_Clear_Natural_3.jpg",
+      "mimeType": "image/jpeg",
+      "fileExtension": "jpg",
+      "size": "150042",
+      "folder": "Tablet/Item_27/Clear/Natural"
+    },
+    {
+      "id": "1ZI_h4t9PgnRmtT24RaASMdBgv4oj-Y2V",
+      "name": "Electronics_Tablet_Item_27_Clear_Natural_2.jpg",
+      "mimeType": "image/jpeg",
+      "fileExtension": "jpg",
+      "size": "156618",
+      "folder": "Tablet/Item_27/Clear/Natural"
+    },
+    {
+      "id": "1vv5mKnfuwunJlcpFdThwV4Kcd8gz2Ydq",
+      "name": "Electronics_Tablet_Item_27_Clear_Natural_1.jpg",
+      "mimeType": "image/jpeg",
+      "fileExtension": "jpg",
+      "size": "159034",
+      "folder": "Tablet/Item_27/Clear/Natural"
+    },
+    {
+      "id": "1uflEydo3FCmAV67uB6fP2Lx1JUC6_vBw",
+      "name": "Electronics_Tablet_Item_27_Unusual_Natural_2.jpg",
+      "mimeType": "image/jpeg",
+      "fileExtension": "jpg",
+      "size": "97820",
+      "folder": "Tablet/Item_27/Unusual/Natural"
+    },
+    {
+      "id": "1gbLOuhaazJm_UARpl4sIhZ8IGPBExtRI",
+      "name": "Electronics_Tablet_Item_27_Unusual_Natural_1.jpg",
+      "mimeType": "image/jpeg",
+      "fileExtension": "jpg",
+      "size": "97693",
+      "folder": "Tablet/Item_27/Unusual/Natural"
+    },
+    {
+      "id": "191Ztul9n1ewaaxRcVzL2BcijrSYu9LAI",
+      "name": "Electronics_Tablet_Item_33_Clear_Iconic_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "13672",
+      "folder": "Tablet/Item_33/Clear/Iconic"
+    },
+    {
+      "id": "1uOFIKcwN3cb4MaR7_-AfH5d4LDAGEqgr",
+      "name": "Electronics_Tablet_Item_33_Clear_Iconic_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "4532",
+      "folder": "Tablet/Item_33/Clear/Iconic"
+    },
+    {
+      "id": "1w2Cxg5ZOcJf0effk2s37em-s4kKYeqbV",
+      "name": "Electronics_Tablet_Item_28_Clear_Iconic_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "73618",
+      "folder": "Tablet/Item_28/Clear/Iconic"
+    },
+    {
+      "id": "1Vin2o9dd_OQiYhN6HlQGRlB4O_eklDx8",
+      "name": "Electronics_Tablet_Item_28_Clear_Iconic_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "60208",
+      "folder": "Tablet/Item_28/Clear/Iconic"
+    },
+    {
+      "id": "17pY-2jy5vpIuKIM-8HI9Q7kubekY9zp5",
+      "name": "Electronics_Tablet_Item_29_Unusual_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "6732",
+      "folder": "Tablet/Item_29/Unusual/Natural"
+    },
+    {
+      "id": "1Dexxg_Z9NbssgAcfnX-XZ0CrQZzjfQEq",
+      "name": "Electronics_Tablet_Item_29_Unusual_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "9186",
+      "folder": "Tablet/Item_29/Unusual/Natural"
+    },
+    {
+      "id": "1x09gfQ1ow95higRXZxnL3v2XG9g4zZKH",
+      "name": "Electronics_Tablet_Item_29_Busy_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "18806",
+      "folder": "Tablet/Item_29/Busy/Natural"
+    },
+    {
+      "id": "1SlUW78AKkX1H9g9-FizdMFzNWJ8_ODxx",
+      "name": "Electronics_Tablet_Item_29_Busy_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "18326",
+      "folder": "Tablet/Item_29/Busy/Natural"
+    },
+    {
+      "id": "12WVbHC-WBs4EKli4-L1oOMFjsqb63mK9",
+      "name": "Electronics_Tablet_Item_29_Clear_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "14144",
+      "folder": "Tablet/Item_29/Clear/Natural"
+    },
+    {
+      "id": "1dnpKYa6X3wzP1EEeRVJJYCmFO0Lp8Zoa",
+      "name": "Electronics_Tablet_Item_29_Clear_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "26980",
+      "folder": "Tablet/Item_29/Clear/Natural"
+    },
+    {
+      "id": "12iR-Hf6rzwcZZE1o48bUvM6mLTo1hwuO",
+      "name": "Electronics_Tablet_Item_50_Clear_Natural_3.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "8640",
+      "folder": "Tablet/Item_50/Clear/Natural"
+    },
+    {
+      "id": "1pRAwzEUy4Jp2X3VnT7PUjLkOeWmOV0bA",
+      "name": "Electronics_Tablet_Item_50_Clear_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "17430",
+      "folder": "Tablet/Item_50/Clear/Natural"
+    },
+    {
+      "id": "17EMpvlCO3G0ZCTARF4eB6Xq4OX-vfmt-",
+      "name": "Electronics_Tablet_Item_50_Clear_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "10618",
+      "folder": "Tablet/Item_50/Clear/Natural"
+    },
+    {
+      "id": "1GEimNjMh6vR8XPg5DGsrQcIlLDyukg4y",
+      "name": "Electronics_Tablet_Item_43_Clear_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "43766",
+      "folder": "Tablet/Item_43/Clear/Natural"
+    },
+    {
+      "id": "1vFaLW-mQUCtHiVgWkHhl0d3GrJgGLPAe",
+      "name": "Electronics_Tablet_Item_43_Clear_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "77098",
+      "folder": "Tablet/Item_43/Clear/Natural"
+    },
+    {
+      "id": "122t6DF96QwxglBBwzRppJra8idDX_5-q",
+      "name": "Electronics_Tablet_Item_46_Clear_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "35150",
+      "folder": "Tablet/Item_46/Clear/Natural"
+    },
+    {
+      "id": "1GQLXgVOxELAAkrNmXH8doMD_N0Fa02fE",
+      "name": "Electronics_Tablet_Item_46_Clear_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "26996",
+      "folder": "Tablet/Item_46/Clear/Natural"
+    },
+    {
+      "id": "1I61fIPI4wnZbwdjG71UUWX2SyFUf-QVF",
+      "name": "Electronics_Tablet_Item_31_Busy_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "48032",
+      "folder": "Tablet/Item_31/Busy/Natural"
+    },
+    {
+      "id": "1VvljX7mItdxNlB-o26uq2qI7wJp71lIy",
+      "name": "Electronics_Tablet_Item_31_Clear_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "61618",
+      "folder": "Tablet/Item_31/Clear/Natural"
+    },
+    {
+      "id": "1MzH1j5tYXdvH_WjxSgN7RE3cB_INj0yy",
+      "name": "Electronics_Tablet_Item_31_Clear_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "58320",
+      "folder": "Tablet/Item_31/Clear/Natural"
+    },
+    {
+      "id": "1qgpxCuBJHJjzsr9GKL3SHXm504P2Mumn",
+      "name": "Electronics_Tablet_Item_49_Clear_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "75254",
+      "folder": "Tablet/Item_49/Clear/Natural"
+    },
+    {
+      "id": "1oaGvkk_7G_3HW028uIm39cHSKmRNBohd",
+      "name": "Electronics_Tablet_Item_49_Clear_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "26508",
+      "folder": "Tablet/Item_49/Clear/Natural"
+    },
+    {
+      "id": "11PZG8N07gYX3FVQTxX0e05-pQ2M11jVZ",
+      "name": "Electronics_Tablet_Item_22_Clear_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "19972",
+      "folder": "Tablet/Item_22/Clear/Natural"
+    },
+    {
+      "id": "1yHQidwij3r10rH4n5dkVPRGqD22rfShH",
+      "name": "Electronics_Tablet_Item_22_Clear_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "7970",
+      "folder": "Tablet/Item_22/Clear/Natural"
+    },
+    {
+      "id": "1aI6dTXRvd2Z78fmShrm9tluNI1dSXti_",
+      "name": "Electronics_Tablet_Item_41_Busy_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "97696",
+      "folder": "Tablet/Item_41/Busy/Natural"
+    },
+    {
+      "id": "1oNgNKTBeVa3LHFhxSGWPYCPYsndszRxw",
+      "name": "Electronics_Tablet_Item_41_Busy_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "82912",
+      "folder": "Tablet/Item_41/Busy/Natural"
+    },
+    {
+      "id": "1zA5kYcu1MmI3J5wRke4m1zHu-rZQk64V",
+      "name": "Electronics_Tablet_Item_45_Clear_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "20144",
+      "folder": "Tablet/Item_45/Clear/Natural"
+    },
+    {
+      "id": "1uLftnnTTAREMUGFUoZ0uRrLXbLQAC0Bp",
+      "name": "Electronics_Tablet_Item_45_Clear_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "28438",
+      "folder": "Tablet/Item_45/Clear/Natural"
+    },
+    {
+      "id": "1yPCMB20_xMc_7o-UgEzu0FXZkrnVbxiZ",
+      "name": "Electronics_Tablet_Item_48_Clear_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "22450",
+      "folder": "Tablet/Item_48/Clear/Natural"
+    },
+    {
+      "id": "15HVEk3b0igNjWEHRjW7OkU6fmuK_EHNx",
+      "name": "Electronics_Tablet_Item_48_Clear_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "16492",
+      "folder": "Tablet/Item_48/Clear/Natural"
+    },
+    {
+      "id": "1iAkn42LMRkkbWtUQ00Jezc6ofLxA-o3C",
+      "name": "Electronics_Tablet_Item_44_Clear_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "144368",
+      "folder": "Tablet/Item_44/Clear/Natural"
+    },
+    {
+      "id": "1F9S2wMm9fZMqGtALSplGzgFvRo-eaT4C",
+      "name": "Electronics_Tablet_Item_44_Clear_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "17110",
+      "folder": "Tablet/Item_44/Clear/Natural"
+    },
+    {
+      "id": "1darzKvk8V2PLEmWRNCB9wIwiFU7y21M7",
+      "name": "Electronics_Tablet_Item_37_Clear_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "20358",
+      "folder": "Tablet/Item_37/Clear/Natural"
+    },
+    {
+      "id": "19L_WnerPg3BhM7OBgT7H7zF0D8Vaf8V0",
+      "name": "Electronics_Tablet_Item_37_Clear_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "36174",
+      "folder": "Tablet/Item_37/Clear/Natural"
+    },
+    {
+      "id": "1757jtCe-AGDcy6SlxFJ-ccQxntbT8DSU",
+      "name": "Electronics_Tablet_Item_26_Unusual_Natural_1.jpg",
+      "mimeType": "image/jpeg",
+      "fileExtension": "jpg",
+      "size": "41859",
+      "folder": "Tablet/Item_26/Unusual/Natural"
+    },
+    {
+      "id": "1YlzVyI-06dZVZagNC0L0FBWU5diDYJ52",
+      "name": "Electronics_Tablet_Item_26_Clear_Natural_4.jpg",
+      "mimeType": "image/jpeg",
+      "fileExtension": "jpg",
+      "size": "50910",
+      "folder": "Tablet/Item_26/Clear/Natural"
+    },
+    {
+      "id": "1y3cxNHZjlCP7jgxvmjqOBHSrLHaaAbrf",
+      "name": "Electronics_Tablet_Item_26_Clear_Natural_3.jpg",
+      "mimeType": "image/jpeg",
+      "fileExtension": "jpg",
+      "size": "37826",
+      "folder": "Tablet/Item_26/Clear/Natural"
+    },
+    {
+      "id": "1NZYhtupEZJYh1q9VO9qsyRDvWBX1NNab",
+      "name": "Electronics_Tablet_Item_26_Clear_Natural_2.jpg",
+      "mimeType": "image/jpeg",
+      "fileExtension": "jpg",
+      "size": "45625",
+      "folder": "Tablet/Item_26/Clear/Natural"
+    },
+    {
+      "id": "1ZSc2bsfnN8d53YP9BH803GjP2vNIzdNh",
+      "name": "Electronics_Tablet_Item_26_Clear_Natural_1.jpg",
+      "mimeType": "image/jpeg",
+      "fileExtension": "jpg",
+      "size": "428486",
+      "folder": "Tablet/Item_26/Clear/Natural"
+    },
+    {
+      "id": "1Q9AY1Cv0VSMfG5hnmPk524fkW-fqPSo_",
+      "name": "Electronics_Tablet_Item_39_Busy_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "36364",
+      "folder": "Tablet/Item_39/Busy/Natural"
+    },
+    {
+      "id": "1pp36hSn3hj8Ne_QCeA9kcN5jS7KpG92D",
+      "name": "Electronics_Tablet_Item_39_Busy_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "34260",
+      "folder": "Tablet/Item_39/Busy/Natural"
+    },
+    {
+      "id": "1kHB3C7nueaLNaZJsFgKftPPRfS7UkZmq",
+      "name": "Electronics_Tablet_Item_39_Clear_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "27304",
+      "folder": "Tablet/Item_39/Clear/Natural"
+    },
+    {
+      "id": "1oyWVcIqf_MQFj_38wufU9JRXLS33oq00",
+      "name": "Electronics_Tablet_Item_34_Clear_Iconic_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "35348",
+      "folder": "Tablet/Item_34/Clear/Iconic"
+    },
+    {
+      "id": "14pw7smVPf8dd9r2Qg81Bdt6o5StsoDOn",
+      "name": "Electronics_Tablet_Item_34_Clear_Iconic_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "14796",
+      "folder": "Tablet/Item_34/Clear/Iconic"
+    },
+    {
+      "id": "1n6FsXfSemZ94iN4FDSrEHZ1l7nQ1KGtu",
+      "name": "Electronics_Tablet_Item_30_Clear_Natural_2.jpg",
+      "mimeType": "image/jpeg",
+      "fileExtension": "jpg",
+      "size": "9182",
+      "folder": "Tablet/Item_30/Clear/Natural"
+    },
+    {
+      "id": "12F3Pghi6XRSu0AsZn8tomYgC1gymsJb1",
+      "name": "Electronics_Tablet_Item_30_Clear_Natural_1.jpg",
+      "mimeType": "image/jpeg",
+      "fileExtension": "jpg",
+      "size": "34069",
+      "folder": "Tablet/Item_30/Clear/Natural"
+    },
+    {
+      "id": "1Sfwt0wk61B-_ZSnZJ_niIZ8VUXokc9pu",
+      "name": "Electronics_Tablet_Item_21_Clear_Natural_3.jpg",
+      "mimeType": "image/jpeg",
+      "fileExtension": "jpg",
+      "size": "112767",
+      "folder": "Tablet/Item_21/Clear/Natural"
+    },
+    {
+      "id": "1NPi1h6s95Nwr5pmKWZeDGkagNEH9UjtQ",
+      "name": "Electronics_Tablet_Item_21_Clear_Natural_2.jpg",
+      "mimeType": "image/jpeg",
+      "fileExtension": "jpg",
+      "size": "111942",
+      "folder": "Tablet/Item_21/Clear/Natural"
+    },
+    {
+      "id": "1-YblgglN2yM20eZd2EcX9_OeD3-OCjKi",
+      "name": "Electronics_Tablet_Item_21_Clear_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "31438",
+      "folder": "Tablet/Item_21/Clear/Natural"
+    },
+    {
+      "id": "1e7jJBJHSR35GpNmriiqAmlPY9Ul-qPdu",
+      "name": "Electronics_Tablet_Item_23_Clear_Natural_3.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "26932",
+      "folder": "Tablet/Item_23/Clear/Natural"
+    },
+    {
+      "id": "1bUH6AfrWOn_ekW0COCnBAiUe8Kc1LHL3",
+      "name": "Electronics_Tablet_Item_23_Clear_Natural_2.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "7590",
+      "folder": "Tablet/Item_23/Clear/Natural"
+    },
+    {
+      "id": "1mpzbL_ho11FCAiGLy9MbEG17XsrpxkwA",
+      "name": "Electronics_Tablet_Item_23_Clear_Natural_1.webp",
+      "mimeType": "image/webp",
+      "fileExtension": "webp",
+      "size": "16760",
+      "folder": "Tablet/Item_23/Clear/Natural"
+    }
+  ]
+}

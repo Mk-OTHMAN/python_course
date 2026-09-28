@@ -1,0 +1,166 @@
+{
+    "root_directory": "/home/mk/Asga_projects/dataset/AI/V4.1/Electronics/Tablet",
+    "total_directories": 105,
+    "total_leaf_directories": 37,
+    "total_images": 87,
+    "ignored_directories": [
+        "Fake",
+        "Multiple",
+        "blurry",
+        "compression",
+        "low_light",
+        "low_resolution",
+        "noise",
+        "overexposed"
+    ],
+    "directories": [
+        {
+            "directory": "Item_21/Clear/Natural",
+            "image_count": 3
+        },
+        {
+            "directory": "Item_22/Clear/Natural",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_23/Clear/Natural",
+            "image_count": 3
+        },
+        {
+            "directory": "Item_24/Clear/Natural",
+            "image_count": 4
+        },
+        {
+            "directory": "Item_25/Clear/Natural",
+            "image_count": 5
+        },
+        {
+            "directory": "Item_25/Unusual/Natural",
+            "image_count": 3
+        },
+        {
+            "directory": "Item_26/Clear/Natural",
+            "image_count": 4
+        },
+        {
+            "directory": "Item_26/Unusual/Natural",
+            "image_count": 1
+        },
+        {
+            "directory": "Item_27/Clear/Natural",
+            "image_count": 5
+        },
+        {
+            "directory": "Item_27/Unusual/Natural",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_28/Clear/Iconic",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_29/Busy/Natural",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_29/Clear/Natural",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_29/Unusual/Natural",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_30/Clear/Natural",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_31/Busy/Natural",
+            "image_count": 1
+        },
+        {
+            "directory": "Item_31/Clear/Natural",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_32/Clear/Natural",
+            "image_count": 3
+        },
+        {
+            "directory": "Item_33/Clear/Iconic",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_34/Clear/Iconic",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_35/Clear/Natural",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_36/Clear/Natural",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_37/Clear/Natural",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_38/Clear/Natural",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_39/Busy/Natural",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_39/Clear/Natural",
+            "image_count": 1
+        },
+        {
+            "directory": "Item_40/Busy/Natural",
+            "image_count": 3
+        },
+        {
+            "directory": "Item_41/Busy/Natural",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_42/Clear/Natural",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_43/Clear/Natural",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_44/Clear/Natural",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_45/Clear/Natural",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_46/Clear/Natural",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_47/Clear/Natural",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_48/Clear/Natural",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_49/Clear/Natural",
+            "image_count": 2
+        },
+        {
+            "directory": "Item_50/Clear/Natural",
+            "image_count": 3
+        }
+    ]
+}
